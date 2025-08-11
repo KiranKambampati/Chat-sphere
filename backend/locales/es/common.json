@@ -1,0 +1,119 @@
+{
+  "app": {
+    "name": "ChatSphere",
+    "tagline": "Conéctate con el mundo",
+    "description": "Una plataforma de mensajería moderna para comunidades e individuos"
+  },
+  "navigation": {
+    "home": "Inicio",
+    "chats": "Chats",
+    "communities": "Comunidades",
+    "explore": "Explorar",
+    "settings": "Configuración",
+    "profile": "Perfil",
+    "help": "Ayuda y Soporte",
+    "about": "Acerca de"
+  },
+  "actions": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "update": "Actualizar",
+    "send": "Enviar",
+    "reply": "Responder",
+    "share": "Compartir",
+    "upload": "Subir",
+    "download": "Descargar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "confirm": "Confirmar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "close": "Cerrar",
+    "open": "Abrir",
+    "join": "Unirse",
+    "leave": "Salir",
+    "invite": "Invitar"
+  },
+  "time": {
+    "now": "Ahora mismo",
+    "minutesAgo": "Hace {{count}} minuto",
+    "minutesAgo_plural": "Hace {{count}} minutos",
+    "hoursAgo": "Hace {{count}} hora",
+    "hoursAgo_plural": "Hace {{count}} horas",
+    "daysAgo": "Hace {{count}} día",
+    "daysAgo_plural": "Hace {{count}} días",
+    "weeksAgo": "Hace {{count}} semana",
+    "weeksAgo_plural": "Hace {{count}} semanas",
+    "monthsAgo": "Hace {{count}} mes",
+    "monthsAgo_plural": "Hace {{count}} meses",
+    "yearsAgo": "Hace {{count}} año",
+    "yearsAgo_plural": "Hace {{count}} años",
+    "yesterday": "Ayer",
+    "today": "Hoy",
+    "tomorrow": "Mañana"
+  },
+  "status": {
+    "online": "En línea",
+    "offline": "Desconectado",
+    "away": "Ausente",
+    "busy": "Ocupado",
+    "invisible": "Invisible",
+    "typing": "escribiendo...",
+    "recording": "grabando..."
+  },
+  "notifications": {
+    "newMessage": "Nuevo mensaje de {{user}}",
+    "newMessages": "Tienes {{count}} mensaje nuevo",
+    "newMessages_plural": "Tienes {{count}} mensajes nuevos",
+    "mention": "{{user}} te ha mencionado",
+    "friendRequest": "{{user}} te ha enviado una solicitud de amistad",
+    "communityInvite": "{{user}} te ha invitado a unirte a {{community}}",
+    "callIncoming": "Llamada entrante de {{user}}",
+    "callMissed": "Llamada perdida de {{user}}"
+  },
+  "errors": {
+    "generic": "Algo salió mal",
+    "networkError": "Error de red. Por favor, comprueba tu conexión",
+    "unauthorized": "No estás autorizado para realizar esta acción",
+    "notFound": "El recurso solicitado no fue encontrado",
+    "validationError": "Por favor, revisa el formulario para ver los errores",
+    "serverError": "Error del servidor. Por favor, inténtalo de nuevo más tarde"
+  },
+  "success": {
+    "saved": "Guardado con éxito",
+    "updated": "Actualizado con éxito",
+    "deleted": "Eliminado con éxito",
+    "created": "Creado con éxito",
+    "sent": "Enviado con éxito",
+    "uploaded": "Subido con éxito"
+  },
+  "placeholders": {
+    "search": "Buscar...",
+    "message": "Escribe un mensaje...",
+    "email": "Introduce tu correo electrónico",
+    "password": "Introduce tu contraseña",
+    "username": "Introduce tu nombre de usuario"
+  },
+  "accessibility": {
+    "skipToContent": "Saltar al contenido",
+    "darkMode": "Alternar modo oscuro",
+    "notifications": "Alternar notificaciones",
+    "volume": "Ajustar volumen",
+    "zoomIn": "Acercar",
+    "zoomOut": "Alejar",
+    "attachFile": "Adjuntar archivo",
+    "sendMessage": "Enviar mensaje",
+    "startCall": "Iniciar llamada",
+    "endCall": "Finalizar llamada"
+  },
+  "language": {
+    "name": "Español",
+    "select": "Seleccionar idioma",
+    "current": "Idioma actual: {{language}}"
+  }
+}

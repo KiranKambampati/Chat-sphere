@@ -1,0 +1,119 @@
+{
+  "app": {
+    "name": "ChatSphere",
+    "tagline": "Connect with the world",
+    "description": "A modern messaging platform for communities and individuals"
+  },
+  "navigation": {
+    "home": "Home",
+    "chats": "Chats",
+    "communities": "Communities",
+    "explore": "Explore",
+    "settings": "Settings",
+    "profile": "Profile",
+    "help": "Help & Support",
+    "about": "About"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "update": "Update",
+    "send": "Send",
+    "reply": "Reply",
+    "share": "Share",
+    "upload": "Upload",
+    "download": "Download",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "open": "Open",
+    "join": "Join",
+    "leave": "Leave",
+    "invite": "Invite"
+  },
+  "time": {
+    "now": "Just now",
+    "minutesAgo": "{{count}} minute ago",
+    "minutesAgo_plural": "{{count}} minutes ago",
+    "hoursAgo": "{{count}} hour ago",
+    "hoursAgo_plural": "{{count}} hours ago",
+    "daysAgo": "{{count}} day ago",
+    "daysAgo_plural": "{{count}} days ago",
+    "weeksAgo": "{{count}} week ago",
+    "weeksAgo_plural": "{{count}} weeks ago",
+    "monthsAgo": "{{count}} month ago",
+    "monthsAgo_plural": "{{count}} months ago",
+    "yearsAgo": "{{count}} year ago",
+    "yearsAgo_plural": "{{count}} years ago",
+    "yesterday": "Yesterday",
+    "today": "Today",
+    "tomorrow": "Tomorrow"
+  },
+  "status": {
+    "online": "Online",
+    "offline": "Offline",
+    "away": "Away",
+    "busy": "Busy",
+    "invisible": "Invisible",
+    "typing": "typing...",
+    "recording": "recording..."
+  },
+  "notifications": {
+    "newMessage": "New message from {{user}}",
+    "newMessages": "You have {{count}} new message",
+    "newMessages_plural": "You have {{count}} new messages",
+    "mention": "{{user}} mentioned you",
+    "friendRequest": "{{user}} sent you a friend request",
+    "communityInvite": "{{user}} invited you to join {{community}}",
+    "callIncoming": "Incoming call from {{user}}",
+    "callMissed": "Missed call from {{user}}"
+  },
+  "errors": {
+    "generic": "Something went wrong",
+    "networkError": "Network error. Please check your connection",
+    "unauthorized": "You are not authorized to perform this action",
+    "notFound": "The requested resource was not found",
+    "validationError": "Please check the form for errors",
+    "serverError": "Server error. Please try again later"
+  },
+  "success": {
+    "saved": "Successfully saved",
+    "updated": "Successfully updated",
+    "deleted": "Successfully deleted",
+    "created": "Successfully created",
+    "sent": "Successfully sent",
+    "uploaded": "Successfully uploaded"
+  },
+  "placeholders": {
+    "search": "Search...",
+    "message": "Type a message...",
+    "email": "Enter your email",
+    "password": "Enter your password",
+    "username": "Enter your username"
+  },
+  "accessibility": {
+    "skipToContent": "Skip to content",
+    "darkMode": "Toggle dark mode",
+    "notifications": "Toggle notifications",
+    "volume": "Adjust volume",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "attachFile": "Attach file",
+    "sendMessage": "Send message",
+    "startCall": "Start call",
+    "endCall": "End call"
+  },
+  "language": {
+    "name": "English",
+    "select": "Select language",
+    "current": "Current language: {{language}}"
+  }
+}
